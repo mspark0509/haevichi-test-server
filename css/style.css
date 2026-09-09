@@ -1155,6 +1155,12 @@ footer {
         grid-column: 1/3;
     }
 
+    /* room */
+    .swiper-button-next,
+    .swiper-button-prev {
+        display: none;
+    }
+
     .dining-list>li .text-box {
         /* padding:5vw; */
         display: flex;
@@ -1218,11 +1224,6 @@ footer {
 
     .room-type-wrap>div>ul .text-box>.left h3 {
         font-size: 1.5em;
-    }
-    /* room */
-    .swiper-button-next,
-    .swiper-button-prev{
-        display: none;
     }
 
     /* footer */
