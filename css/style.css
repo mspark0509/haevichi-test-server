@@ -115,7 +115,7 @@ header:hover .main-menu>li>a {
     left: 0;
     top: 77px;
     line-height: 2;
-    padding: 1.13em 0;
+    padding: 1.13em 1em;
     /* display: flex; */
 }
 
